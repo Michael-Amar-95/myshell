@@ -1,7 +1,3 @@
-/*
- * Michael Amar 316429596
- * */
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
